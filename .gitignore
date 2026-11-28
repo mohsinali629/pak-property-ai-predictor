@@ -1,61 +1,29 @@
-
-# Python cache files
+# Python & virtual environments
 __pycache__/
 *.py[cod]
 *$py.class
-
-# Virtual environments
-venv/
 .venv/
-env/
+venv/
 ENV/
-virtualenv/
 
-# Environment variables and secrets
-.env
-.env.*
-!.env.example
-
-# Python build files
-build/
-dist/
-*.egg-info/
-.eggs/
-wheels/
-
-# Testing and coverage
+# Testing & coverage
 .pytest_cache/
 .coverage
-.coverage.*
 htmlcov/
-.tox/
-.nox/
 
-# Jupyter Notebook
+# Jupyter
 .ipynb_checkpoints/
 
-# IDE settings
-.vscode/
-.idea/
-*.sublime-workspace
-
-# Logs
-*.log
-
-# Operating system files
+# IDE & OS
 .DS_Store
 Thumbs.db
-desktop.ini
+.vscode/
+.idea/
 
-# Type checking and linting
-.mypy_cache/
-.pyright/
-.ruff_cache/
+# Environment secrets
+.env
+*.log
 
-# Local databases
-*.sqlite3
-*.db
-
-# Temporary files
-*.tmp
-*.bak
+# Note: Review dataset & binary model size before pushing to remote repositories
+# data/*.csv
+# models/*.joblib
