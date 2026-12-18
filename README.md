@@ -32,6 +32,8 @@
 
 - **File:** `data/property_dataset_lahore_karachi.csv` (`5,643` rows × `20` columns)
 - **Segments:** Lahore Buy (`2,061`), Lahore Rent (`1,006`), Karachi Buy (`1,538`), Karachi Rent (`1,038`)
+> ## Graph
+![](reports/figures/03_buy_vs_rent_by_city.png)
 - **Property Type:** `House` (`5,602` records = `99.27%`; `41` unspecified records)
 - **Area Standard:** `1 Marla = 272.25 Sq. Ft.` | `1 Kanal = 20 Marla (5,445 Sq. Ft.)` | `1 Sq. Yd. = 9 Sq. Ft.`
 
@@ -145,3 +147,13 @@ See [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md) and [docs/MODEL_CARD.md](docs/MOD
 - Listings reflect **historical asking prices** scraped from Zameen.com (`2026-11-21` to `2026-11-27`), not live availability or closed sale prices.
 - Strictly scoped to **Houses** in **Lahore and Karachi**; apartments, plots, and commercial properties are not supported.
 - Predictions are statistical approximations (not formal bank or legal appraisals) and carry higher variance on ultra-luxury estates (`>1 Kanal`) and unseen neighbourhoods.
+
+# Web Visuals
+> ## Home
+![Home](visuals/1img.png)
+> ## Ai Price Predictor
+![Ai Price Predictor](visuals/4img.png)
+> ## Ai Smart Search
+![Ai Price Predictor](visuals/2img.png)
+> ## Property Details
+![Property Details](visuals/3img.png)
